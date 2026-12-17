@@ -126,6 +126,33 @@ a{color:inherit;}
 .map .ti{width:14px;height:14px;fill:var(--red);}
 .map:active{background:var(--paper);}
 
+
+/* where to eat */
+.eat-intro{font-size:16px;line-height:1.55;margin:0 0 18px;color:#42382e;}
+.eats{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+.eat{background:var(--cream);border:1.5px solid var(--ink);box-shadow:6px 6px 0 rgba(38,32,26,.14);display:flex;flex-direction:column;position:relative;}
+.eat-photo{position:relative;aspect-ratio:16/10;overflow:hidden;border-bottom:1.5px solid var(--ink);background:var(--paper-2);}
+.eat-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:1;filter:saturate(.95);}
+.ph-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  background:linear-gradient(160deg,#1d6f78,var(--teal-d));color:#f6d79d;font-family:'Oswald',sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:12px;}
+.ph-i{width:40px;height:40px;fill:#f6d79d;opacity:.9;}
+.pick{position:absolute;left:0;top:0;z-index:2;font-family:'Oswald',sans-serif;font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  background:var(--red);color:var(--cream);padding:6px 10px;box-shadow:3px 3px 0 rgba(0,0,0,.2);}
+.eat-body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1;}
+.eat h3{font-family:'Playfair Display',serif;font-weight:700;font-size:22px;line-height:1.1;margin:2px 0 8px;}
+.eat p{margin:0 0 10px;font-size:15px;line-height:1.5;color:#42382e;flex:1;}
+.onplan{display:flex;align-items:center;gap:6px;font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:8px;}
+.onplan .ti{width:14px;height:14px;fill:var(--red);}
+.warn{font-size:14px;line-height:1.4;background:rgba(181,57,44,.08);border-left:3px solid var(--red);padding:6px 10px;margin-bottom:10px;}
+.eat .tags{margin-bottom:12px;}
+.eat-btns{display:flex;gap:8px;flex-wrap:wrap;}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:8px 12px;text-decoration:none;font-family:'Oswald',sans-serif;
+  font-size:13px;letter-spacing:.06em;background:var(--teal);color:var(--cream);border:1.5px solid var(--teal-d);}
+.btn-map{background:#fff;color:var(--ink);border-color:rgba(38,32,26,.35);}
+.btn-map .ti{width:14px;height:14px;fill:var(--red);}
+.chip-eat{background:var(--teal);border-color:var(--teal);color:var(--cream);}
+.chip-eat span{color:#f6d79d;}
+
 /* footer */
 .foot{margin-top:56px;text-align:center;border-top:2px solid var(--teal);padding-top:26px;}
 .stat-row{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;margin-bottom:20px;}
@@ -141,6 +168,7 @@ a{color:inherit;}
 .top.show{display:block;}
 
 @media(max-width:640px){
+  .eats{grid-template-columns:1fr;}
   .info{grid-template-columns:1fr;}
   .todo{columns:1;}
   .slot{grid-template-columns:1fr;gap:2px;}
@@ -153,6 +181,7 @@ a{color:inherit;}
   .hero{padding-top:44px;}
 }
 @media print{
+  .eat-btns{display:none!important;}
   .strip,.top,.maps{display:none!important;}
   .card{break-inside:avoid;box-shadow:none;}
   .ideas[open] summary,.ideas{border:none;}
@@ -183,7 +212,7 @@ a{color:inherit;}
 </header>
 
 <nav class="strip" aria-label="Days">
-  <div class="strip-in" id="strip"><a class="chip" href="#d19" data-date="2026-12-19"><span>Sat</span><b>19</b></a><a class="chip" href="#d20" data-date="2026-12-20"><span>Sun</span><b>20</b></a><a class="chip" href="#d21" data-date="2026-12-21"><span>Mon</span><b>21</b></a><a class="chip" href="#d22" data-date="2026-12-22"><span>Tue</span><b>22</b></a><a class="chip" href="#d23" data-date="2026-12-23"><span>Wed</span><b>23</b></a><a class="chip" href="#d24" data-date="2026-12-24"><span>Thu</span><b>24</b></a><a class="chip" href="#d25" data-date="2026-12-25"><span>Fri</span><b>25</b></a><a class="chip" href="#d26" data-date="2026-12-26"><span>Sat</span><b>26</b></a><a class="chip" href="#d27" data-date="2026-12-27"><span>Sun</span><b>27</b></a><a class="chip" href="#d28" data-date="2026-12-28"><span>Mon</span><b>28</b></a><a class="chip" href="#d29" data-date="2026-12-29"><span>Tue</span><b>29</b></a></div>
+  <div class="strip-in" id="strip"><a class="chip" href="#d19" data-date="2026-12-19"><span>Sat</span><b>19</b></a><a class="chip" href="#d20" data-date="2026-12-20"><span>Sun</span><b>20</b></a><a class="chip" href="#d21" data-date="2026-12-21"><span>Mon</span><b>21</b></a><a class="chip" href="#d22" data-date="2026-12-22"><span>Tue</span><b>22</b></a><a class="chip" href="#d23" data-date="2026-12-23"><span>Wed</span><b>23</b></a><a class="chip" href="#d24" data-date="2026-12-24"><span>Thu</span><b>24</b></a><a class="chip" href="#d25" data-date="2026-12-25"><span>Fri</span><b>25</b></a><a class="chip" href="#d26" data-date="2026-12-26"><span>Sat</span><b>26</b></a><a class="chip" href="#d27" data-date="2026-12-27"><span>Sun</span><b>27</b></a><a class="chip" href="#d28" data-date="2026-12-28"><span>Mon</span><b>28</b></a><a class="chip" href="#d29" data-date="2026-12-29"><span>Tue</span><b>29</b></a><a class="chip chip-eat" href="#eat"><span>Where</span><b>Eat</b></a></div>
 </nav>
 
 <div class="wrap">
@@ -425,6 +454,176 @@ a{color:inherit;}
     </article>
   </main>
 
+  <h2 class="sec-title" id="eat">Where to eat · Canggu</h2>
+  <p class="eat-intro">Milk &amp; Madu and Dolan come up again and again for families. The rest add Indonesian, Indian, Mexican, Spanish, Japanese and vegetarian options. If you book only three, start with <b>Dolan</b> for space, <b>Milk &amp; Madu</b> for ease, and <b>Casa Tua</b> for a proper Indonesian family dinner.</p>
+  <section class="eats">
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://milkandmadu.com/wp-content/uploads/2026/04/MM-Snippet-Background.webp" alt="Milk &amp; Madu" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg><span>Western café &amp; pizza</span></div></div><span class="pick">Book first</span>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Western café &amp; pizza</span><span class="place">LUNCH OR DINNER</span></div>
+          <h3>Milk &amp; Madu</h3>
+          <p>The most reliable all-rounder, with lava-stone pizzas and food that keeps every age happy.</p>
+          <div class="onplan"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>On our plan: Sun 20 &amp; Tue 29 lunch</div>
+          <div class="tags"><span class="tag">Playground</span></div>
+          <div class="eat-btns"><a class="btn" href="https://milkandmadu.com/" target="_blank" rel="noopener">milkandmadu.com ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Milk+%26+Madu+Berawa+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://static.chope.co/uploads/2024/07/1720075594_40537.jpg" alt="Dolan Restaurant &amp; Park" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-swing"/></svg><span>International &amp; Indonesian</span></div></div><span class="pick">Book first</span>
+        <div class="eat-body">
+          <div class="meta"><span class="date">International &amp; Indonesian</span><span class="place">LUNCH OR DINNER</span></div>
+          <h3>Dolan Restaurant &amp; Park</h3>
+          <p>A large garden and playground let children play between courses while adults eat properly.</p>
+          <div class="onplan"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>On our plan: Mon 21 dinner</div>
+          <div class="tags"><span class="tag">Big playground</span></div>
+          <div class="eat-btns"><a class="btn" href="https://www.instagram.com/dolancanggu/" target="_blank" rel="noopener">Instagram ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Dolan+Restaurant+%26+Park+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://madeswarung.com/wp-content/uploads/2025/10/310d947fde69b96a0f0352d7529d44bd82060490-scaled.jpg" alt="Made&#x27;s Warung Berawa" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg><span>Indonesian &amp; Western</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Indonesian &amp; Western</span><span class="place">LUNCH OR DINNER</span></div>
+          <h3>Made&#x27;s Warung Berawa</h3>
+          <p>Indoor and outdoor play areas, plus nasi campur, gado-gado, and spaghetti and meatballs for less adventurous eaters.</p>
+          <div class="onplan"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>On our plan: Sat 19 dinner</div>
+          <div class="tags"><span class="tag">Play areas</span></div>
+          <div class="eat-btns"><a class="btn" href="https://madeswarung.com/restaurant/berawa/" target="_blank" rel="noopener">madeswarung.com ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Made%27s+Warung+Berawa" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://static.chope.co/uploads/2023/08/1692854206_75158.jpg" alt="Milu by Nook" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg><span>Asian fusion &amp; Western</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Asian fusion &amp; Western</span><span class="place">LUNCH OR EARLY DINNER</span></div>
+          <h3>Milu by Nook</h3>
+          <p>A relaxed rice-field setting serving pad thai, poke bowls, mie goreng, and crispy pork belly.</p>
+          
+          <div class="tags"><span class="tag">Rice-field views</span></div>
+          <div class="eat-btns"><a class="btn" href="https://www.instagram.com/milubynook/" target="_blank" rel="noopener">Instagram ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Milu+by+Nook+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg><span>Indonesian</span></div></div><span class="pick">Book first</span>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Indonesian</span><span class="place">EARLY DINNER</span></div>
+          <h3>Casa Tua Canggu</h3>
+          <p>Best for an early dinner, with proper Indonesian dishes and rabbits to keep younger children occupied between courses.</p>
+          
+          <div class="tags"><span class="tag">Rabbits</span></div>
+          <div class="eat-btns"><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Casa+Tua+Canggu+Batu+Bolong" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg><span>Italian</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Italian</span><span class="place">LUNCH OR DINNER</span></div>
+          <h3>Studio Pepe</h3>
+          <p>A polished but welcoming Italian choice, and one specifically recommended with children.</p>
+          <div class="warn">Couldn&#x27;t find this one online. Check it exists before planning on it.</div>
+          <div class="tags"></div>
+          <div class="eat-btns"><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Studio+Pepe+Bali+Italian" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://static.chope.co/uploads/2025/03/Salinan-DSC00009-1-1741938141.jpg" alt="Joon Canggu" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wave"/></svg><span>All-day, pool-side</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">All-day, pool-side</span><span class="place">LONG, SLOW LUNCH</span></div>
+          <h3>Joon Canggu</h3>
+          <p>Made for a long lunch, with a pool beside the tables and pizza, lumpia and iga babi on the menu.</p>
+          
+          <div class="tags"><span class="tag">Pool</span></div>
+          <div class="eat-btns"><a class="btn" href="https://www.chope.co/bali-restaurants/restaurant/joon-canggu" target="_blank" rel="noopener">Chope ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Joon+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://static.chope.co/uploads/2026/04/b3a26e4eee1e4c44a8e2d0ff230b4ef0_1775210122903162972.jpg" alt="Penny Lane" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg><span>Balinese &amp; Western</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Balinese &amp; Western</span><span class="place">ALL DAY</span></div>
+          <h3>Penny Lane</h3>
+          <p>A large open courtyard gives children room and spreads the noise, and all-day hours suit naps and early dinners.</p>
+          
+          <div class="tags"><span class="tag">Open courtyard</span></div>
+          <div class="eat-btns"><a class="btn" href="https://www.chope.co/bali-restaurants/restaurant/penny-lane-canggu" target="_blank" rel="noopener">Chope ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Penny+Lane+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://auntyjisbali.com/wp-content/uploads/2024/07/Aunty-Jis-Slider-v2-01.jpg" alt="Aunty Ji&#x27;s" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg><span>Indian</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Indian</span><span class="place">LUNCH OR DINNER</span></div>
+          <h3>Aunty Ji&#x27;s</h3>
+          <p>Pani puri, butter chicken and biryani, with milder options such as cheese naan and mango lassi for the kids.</p>
+          
+          <div class="tags"><span class="tag">Mild options</span></div>
+          <div class="eat-btns"><a class="btn" href="https://auntyjisbali.com/" target="_blank" rel="noopener">auntyjisbali.com ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Aunty+Ji%27s+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://static.wixstatic.com/media/07140a_85a537198af046f6b934774b5950239d%7Emv2.jpg/v1/fit/w_1200,h_800,al_c/07140a_85a537198af046f6b934774b5950239d%7Emv2.jpg" alt="Lacalita" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg><span>Mexican</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Mexican</span><span class="place">EARLY DINNER</span></div>
+          <h3>Lacalita</h3>
+          <p>A lively dinner of tacos al pastor, Baja fish tacos, ceviche and brisket birria. It feels more like a bar as the evening gets later.</p>
+          
+          <div class="tags"><span class="tag">Go early</span></div>
+          <div class="eat-btns"><a class="btn" href="https://www.lacalitabali.com/" target="_blank" rel="noopener">lacalitabali.com ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Lacalita+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://almatapasbar.com/wp-content/uploads/2019/11/Alma_Homepage_Pics18.jpg" alt="Alma Tapas Bar" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg><span>Spanish</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Spanish</span><span class="place">EARLY DINNER</span></div>
+          <h3>Alma Tapas Bar</h3>
+          <p>Good for sharing patatas bravas, croquetas, grilled octopus and steak. Opens in the afternoon, not for lunch.</p>
+          
+          <div class="tags"><span class="tag">Dinner only</span></div>
+          <div class="eat-btns"><a class="btn" href="https://almatapasbar.com/" target="_blank" rel="noopener">almatapasbar.com ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Alma+Tapas+Bar+Berawa+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://billyho.co/wp-content/uploads/2026/10/billy-ho-2610-hero-desktop.webp" alt="Billy Ho" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg><span>Japanese &amp; pan-Asian</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Japanese &amp; pan-Asian</span><span class="place">LUNCH OR DINNER</span></div>
+          <h3>Billy Ho</h3>
+          <p>Higher-end Japanese and pan-Asian food, including pork belly buns, tuna tataki and cold soba. Also recommended with children.</p>
+          
+          <div class="tags"><span class="tag">Special meal</span></div>
+          <div class="eat-btns"><a class="btn" href="https://billyho.co/" target="_blank" rel="noopener">billyho.co ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=Billy+Ho+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://static.chope.co/uploads/2023/08/1692889593_87429.jpg" alt="TYGR Sushi" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg><span>Sushi</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Sushi</span><span class="place">LUNCH OR DINNER</span></div>
+          <h3>TYGR Sushi</h3>
+          <p>The simpler sushi option: rolls, sashimi, gyoza and ramen that usually land well with older children.</p>
+          
+          <div class="tags"><span class="tag">Casual</span></div>
+          <div class="eat-btns"><a class="btn" href="https://www.chope.co/bali-restaurants/restaurant/tygr-sushi-bali-12502936" target="_blank" rel="noopener">Chope ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=TYGR+Sushi+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://images.squarespace-cdn.com/content/v1/6361bddaece9d100d72134f0/390ea4cf-44dd-46b7-8a57-3c499ac5ae4f/IMG_3981.JPG?format=1000w" alt="The Shady Shack" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg><span>Vegetarian &amp; vegan</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Vegetarian &amp; vegan</span><span class="place">BREAKFAST OR LUNCH</span></div>
+          <h3>The Shady Shack</h3>
+          <p>A breezy rice-field setting with smoothie bowls, burritos, vegan lasagne and cauliflower steak.</p>
+          
+          <div class="tags"><span class="tag">Vegetarian</span></div>
+          <div class="eat-btns"><a class="btn" href="https://www.theshadyshackbali.com/" target="_blank" rel="noopener">theshadyshackbali.com ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=The+Shady+Shack+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+      <article class="eat">
+        <div class="eat-photo"><img loading="lazy" referrerpolicy="no-referrer" src="https://static.wixstatic.com/media/60e02f_c20dff886ec44f2187e692f5ac6cd15e~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_85/60e02f_c20dff886ec44f2187e692f5ac6cd15e~mv2.jpg" alt="The Lawn Canggu" onerror="this.remove()"><div class="ph-fallback"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg><span>Beachfront</span></div></div>
+        <div class="eat-body">
+          <div class="meta"><span class="date">Beachfront</span><span class="place">LUNCH OR SUNSET DINNER</span></div>
+          <h3>The Lawn Canggu</h3>
+          <p>Best for a beachfront lunch or early sunset dinner, with pizza, burrata, poke bowls and tacos. Pricier and more adult in feel than the playground spots.</p>
+          
+          <div class="tags"><span class="tag">Beach</span><span class="tag">Sunset</span></div>
+          <div class="eat-btns"><a class="btn" href="https://www.thelawncanggu.com/" target="_blank" rel="noopener">thelawncanggu.com ↗</a><a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&query=The+Lawn+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Maps</a></div>
+        </div>
+      </article>
+  </section>
+
   <footer class="foot">
     <div class="stat-row">
       <div class="stat"><b>11</b><span>Days</span></div>
@@ -433,7 +632,7 @@ a{color:inherit;}
       <div class="stat"><b>3</b><span>Private tour days</span></div>
     </div>
     <p class="note">Mornings start with study time at the villa, the kids have three camp days in the first week, and the private driver-guide covers Ubud, Nusa Penida and the Ayung River. Christmas Day ends with the fire dance at Uluwatu and seafood on the sand.</p>
-    <p class="credit">From the family trip sheet · updated 17 Dec 2026 · For family planning use</p>
+    <p class="credit">From the family trip sheet · updated 18 Dec 2026 · Restaurant photos from each restaurant&#39;s own site or its Chope listing · For family planning use</p>
   </footer>
 </div>
 
