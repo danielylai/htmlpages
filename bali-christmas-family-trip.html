@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a423f">
+<title>Bali · Christmas Family Escape</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap');
+:root{
+  --paper:#efe6d2;--paper-2:#e6dabf;--ink:#26201a;--teal:#0f5b56;--teal-d:#0a423f;
+  --red:#b5392c;--sea:#2f7f9e;--sea-l:#6fb0cf;--ochre:#cf962f;--cream:#f7f1e1;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:78px;}
+body{margin:0;color:var(--ink);font-family:'Spectral',Georgia,serif;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(ellipse at 50% -10%,#f6efdd 0%,var(--paper) 45%,var(--paper-2) 100%);}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px 80px;position:relative;z-index:1;}
+a{color:inherit;}
+
+/* hero */
+.hero{position:relative;padding:58px 22px 0;color:var(--cream);overflow:hidden;
+  background:linear-gradient(180deg,var(--teal-d) 0%,var(--teal) 62%,#1d6f78 100%);}
+.hero .sun{position:absolute;top:40px;left:50%;transform:translateX(-50%);width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,#f6c98a 0%,#e9954a 55%,#d46a3a 100%);
+  box-shadow:0 0 0 12px rgba(246,201,138,.12),0 0 90px rgba(233,149,74,.35);}
+.hero-inner{position:relative;z-index:2;text-align:center;}
+.eyebrow{font-family:'Oswald',sans-serif;font-weight:500;letter-spacing:.42em;text-transform:uppercase;font-size:12px;color:#f6d79d;margin-bottom:10px;}
+.hero h1{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(52px,12vw,104px);line-height:.92;margin:0;text-shadow:0 2px 0 rgba(0,0,0,.18);}
+.hero h1 .it{display:block;font-style:italic;font-weight:600;color:#f6d79d;font-size:.5em;margin-top:6px;}
+.hero .sub{font-family:'Oswald',sans-serif;font-weight:300;letter-spacing:.24em;text-transform:uppercase;font-size:clamp(11px,2.4vw,14px);margin:18px 0 0;color:#dceae6;}
+.routebar{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:22px auto 0;max-width:760px;
+  font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#cfe3df;}
+.routebar b{color:#f6d79d;font-weight:600;}
+.routebar .dot{color:#7fb3ad;}
+.countdown{display:inline-block;margin-top:20px;font-family:'Oswald',sans-serif;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
+  font-size:13px;color:var(--teal-d);background:#f6d79d;padding:7px 14px;box-shadow:3px 3px 0 rgba(0,0,0,.2);}
+.countdown:empty{display:none;}
+.waves{display:block;width:calc(100% + 44px);height:70px;margin:30px -22px 0;}
+
+/* sticky day strip */
+.strip{position:sticky;top:0;z-index:20;background:rgba(239,230,210,.95);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  border-bottom:1.5px solid var(--teal);}
+.strip-in{max-width:920px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:9px 18px;scrollbar-width:none;}
+.strip-in::-webkit-scrollbar{display:none;}
+.chip{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:46px;height:52px;
+  text-decoration:none;font-family:'Oswald',sans-serif;text-transform:uppercase;border:1.5px solid var(--ink);background:var(--cream);}
+.chip span{font-size:10px;letter-spacing:.12em;color:var(--teal);}
+.chip b{font-family:'Playfair Display',serif;font-weight:900;font-size:20px;line-height:1;}
+.chip.is-today{background:var(--red);border-color:var(--red);color:var(--cream);}
+.chip.is-today span{color:#f6d79d;}
+.chip.is-past{opacity:.55;}
+.chip:first-child{margin-left:auto;}.chip:last-child{margin-right:auto;}
+
+/* good to know */
+.sec-title{font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:.3em;text-transform:uppercase;font-size:13px;color:var(--teal);
+  margin:38px 0 14px;display:flex;align-items:center;gap:12px;}
+.sec-title::after{content:"";flex:1;height:1.5px;background:var(--teal);opacity:.5;}
+.info{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.info-box{background:var(--cream);border:1.5px solid var(--teal);box-shadow:5px 5px 0 rgba(15,91,86,.18);padding:16px 18px;}
+.info-box h4{margin:0 0 8px;display:flex;align-items:center;gap:8px;font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--teal-d);}
+.info-box h4 .ti{width:18px;height:18px;fill:var(--red);}
+.info-box p,.info-box li{font-size:15px;line-height:1.5;margin:0;}
+.info-box ul{margin:0;padding-left:18px;}
+.info-box .k{font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ochre);font-weight:500;}
+.info-wide{grid-column:1/-1;}
+.todo{columns:2;column-gap:28px;}
+.todo li{break-inside:avoid;margin-bottom:4px;}
+
+/* day cards */
+.days{display:flex;flex-direction:column;gap:30px;}
+.card{background:var(--cream);border:1.5px solid var(--ink);box-shadow:7px 7px 0 rgba(38,32,26,.16);position:relative;}
+.card-camp{border-color:var(--sea);box-shadow:7px 7px 0 rgba(47,127,158,.22);}
+.card-tour{border-color:var(--teal);box-shadow:7px 7px 0 rgba(15,91,86,.22);}
+.card-xmas{border-color:var(--red);box-shadow:7px 7px 0 rgba(181,57,44,.22);}
+.card.is-today{outline:3px solid var(--red);outline-offset:4px;}
+.card.is-past{opacity:.72;}
+.card-head{display:flex;align-items:flex-start;gap:14px;padding:0 18px 0 0;border-bottom:1.5px solid currentColor;color:var(--ink);position:relative;flex-wrap:wrap;}
+.card-camp .card-head{color:var(--sea);} .card-tour .card-head{color:var(--teal);} .card-xmas .card-head{color:var(--red);}
+.daynum{font-family:'Playfair Display',serif;font-weight:900;font-size:30px;color:var(--cream);background:var(--red);
+  padding:12px 13px 14px;line-height:1;box-shadow:3px 3px 0 rgba(0,0,0,.2);flex:0 0 auto;}
+.card-camp .daynum{background:var(--sea);} .card-tour .daynum{background:var(--teal);}
+.head-txt{flex:1;min-width:0;padding:12px 0 12px;color:var(--ink);}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;font-family:'Oswald',sans-serif;text-transform:uppercase;margin-bottom:3px;}
+.date{font-size:13px;letter-spacing:.1em;color:var(--ochre);font-weight:500;}
+.place{font-size:11px;letter-spacing:.18em;color:var(--teal);font-weight:600;}
+.card h3{font-family:'Playfair Display',serif;font-weight:700;font-size:25px;line-height:1.1;margin:0;}
+.flag{display:flex;align-items:center;gap:6px;align-self:center;margin:0 0 0 auto;font-family:'Oswald',sans-serif;font-weight:600;font-size:11px;
+  letter-spacing:.14em;padding:5px 9px;border:1.2px solid currentColor;background:rgba(247,241,225,.94);white-space:nowrap;}
+.flag .ti{width:14px;height:14px;fill:currentColor;}
+.today-badge{display:none;position:absolute;top:-12px;right:14px;font-family:'Oswald',sans-serif;font-weight:600;font-size:11px;letter-spacing:.2em;
+  text-transform:uppercase;background:var(--red);color:var(--cream);padding:4px 10px;box-shadow:2px 2px 0 rgba(0,0,0,.2);}
+.card.is-today .today-badge{display:block;}
+.body{padding:16px 20px 20px;}
+.blurb{margin:0 0 12px;font-size:15.5px;line-height:1.55;color:#42382e;font-style:italic;}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:'Oswald',sans-serif;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--teal-d);background:rgba(15,91,86,.08);padding:5px 9px;border:1px solid rgba(15,91,86,.3);}
+.tag .ti{width:14px;height:14px;fill:var(--teal);}
+
+.plan{border-top:1px dashed rgba(38,32,26,.25);}
+.slot{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed rgba(38,32,26,.25);}
+.slot-n{font-family:'Oswald',sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);padding-top:3px;}
+.slot ul{list-style:none;margin:0;padding:0;}
+.slot li{display:flex;gap:10px;font-size:16px;line-height:1.45;padding:2px 0;}
+.tm{flex:0 0 84px;font-family:'Oswald',sans-serif;font-weight:500;font-size:14px;color:var(--red);padding-top:1px;}
+.tm-none{display:none;}
+.box{display:flex;gap:12px;margin-top:14px;padding:12px 14px;background:rgba(207,150,47,.10);border-left:3px solid var(--ochre);}
+.box > .ti{width:20px;height:20px;fill:var(--ochre);flex:0 0 auto;margin-top:2px;}
+.box b{font-family:'Oswald',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#7a5a1a;}
+.box p{margin:4px 0 0;font-size:15px;line-height:1.5;}
+.box-addon{background:rgba(47,127,158,.09);border-left-color:var(--sea);}
+.box-addon > .ti{fill:var(--sea);} .box-addon b{color:#1f5a72;}
+.pack{margin:6px 0 0;padding-left:18px;font-size:15px;line-height:1.5;}
+.ideas{margin-top:14px;border:1px dashed rgba(38,32,26,.35);padding:10px 14px;}
+.ideas summary{cursor:pointer;font-family:'Oswald',sans-serif;font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);}
+.ideas ul{margin:8px 0 2px;padding-left:18px;font-size:15px;line-height:1.5;color:#42382e;}
+.maps{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;}
+.maps-l{font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8a7c68;margin-right:2px;}
+.map{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:6px 10px;text-decoration:none;font-size:14px;
+  background:#fff;border:1px solid rgba(38,32,26,.28);}
+.map .ti{width:14px;height:14px;fill:var(--red);}
+.map:active{background:var(--paper);}
+
+/* footer */
+.foot{margin-top:56px;text-align:center;border-top:2px solid var(--teal);padding-top:26px;}
+.stat-row{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;margin-bottom:20px;}
+.stat{font-family:'Oswald',sans-serif;}
+.stat b{display:block;font-family:'Playfair Display',serif;font-weight:900;font-size:38px;color:var(--red);line-height:1;}
+.stat span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);}
+.note{font-style:italic;color:#5a4f42;font-size:14.5px;max-width:620px;margin:0 auto;}
+.credit{font-family:'Oswald',sans-serif;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#998b78;margin-top:18px;}
+
+.top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;display:none;font-family:'Oswald',sans-serif;font-weight:600;
+  font-size:12px;letter-spacing:.16em;text-transform:uppercase;background:var(--red);color:var(--cream);border:0;padding:12px 16px;
+  box-shadow:3px 3px 0 rgba(0,0,0,.25);cursor:pointer;}
+.top.show{display:block;}
+
+@media(max-width:640px){
+  .info{grid-template-columns:1fr;}
+  .todo{columns:1;}
+  .slot{grid-template-columns:1fr;gap:2px;}
+  .tm{flex-basis:76px;}
+  .card h3{font-size:22px;}
+  .head-txt{flex:1 1 calc(100% - 90px);}
+  .flag{margin:0 0 12px 18px;}
+  .eyebrow{letter-spacing:.28em;}
+  .body{padding:14px 16px 18px;}
+  .hero{padding-top:44px;}
+}
+@media print{
+  .strip,.top,.maps{display:none!important;}
+  .card{break-inside:avoid;box-shadow:none;}
+  .ideas[open] summary,.ideas{border:none;}
+  body::before{display:none;}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-plane" viewBox="0 0 24 24"><path d="M2 11l9-2V3.5a1 1 0 012 0V9l9 2v2l-9-1.5V17l2.5 1.5v1.5L12 19l-3.5 1.5V18L11 16.5V11.5L2 13z"/></symbol><symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2v3c-2.5 0-2.5-2-5-2s-2.5 2-5 2-2.5-2-5-2-2.5 2-5 2zM2 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2v3c-2.5 0-2.5-2-5-2s-2.5 2-5 2-2.5-2-5-2-2.5 2-5 2z"/></symbol><symbol id="i-tent" viewBox="0 0 24 24"><path d="M12 3l10 17H2zm0 5l-5.5 10H11v-5h2v5h4.5z"/></symbol><symbol id="i-temple" viewBox="0 0 24 24"><path d="M12 2l3 4h-2l3 4h-2l3 4H7l3-4H8l3-4H9zM6 16h12v2H6zm-2 3h16v2H4z"/></symbol><symbol id="i-car" viewBox="0 0 24 24"><path d="M5 11l2-5h10l2 5h1a1 1 0 011 1v5h-2v2h-3v-2H8v2H5v-2H3v-5a1 1 0 011-1zm2.5-3L6.3 11h11.4l-1.2-3zM6 13a1.5 1.5 0 100 3 1.5 1.5 0 000-3zm12 0a1.5 1.5 0 100 3 1.5 1.5 0 000-3z"/></symbol><symbol id="i-fork" viewBox="0 0 24 24"><path d="M7 2h1.5v6a1 1 0 002 0V2H12v6a2.5 2.5 0 01-2 2.45V22H8V10.45A2.5 2.5 0 016 8V2h1.5v6h-.5zM17 2c1.7 0 3 2 3 5s-1 4.5-2 5v10h-2V2z"/></symbol><symbol id="i-gift" viewBox="0 0 24 24"><path d="M3 8h18v4H3zm1 5h7v8H4zm9 0h7v8h-7zM11 8h2v13h-2zM12 8c-2-4-6-4-6-1.5S10 8 12 8zm0 0c2-4 6-4 6-1.5S14 8 12 8z"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21l-1.4-1.3C5.4 15 2 12 2 8.4 2 5.4 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.4 22 8.4c0 3.6-3.4 6.6-8.6 11.3z"/></symbol><symbol id="i-boat" viewBox="0 0 24 24"><path d="M11 2h2v9h7l-2 5H6l-2-5h7zm0 2L6 9h5zM2 18c2 0 2 2 4 2s2-2 4-2 2 2 4 2 2-2 4-2 2 2 4 2v2c-2 0-2-2-4-2s-2 2-4 2-2-2-4-2-2 2-4 2-2-2-4-2z"/></symbol><symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2s7 8 7 13a7 7 0 01-14 0c0-5 7-13 7-13z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zM11 1h2v4h-2zm0 18h2v4h-2zM1 11h4v2H1zm18 0h4v2h-4zM4.2 5.6l1.4-1.4 2.8 2.8L7 8.4zm11.4 11.4l1.4-1.4 2.8 2.8-1.4 1.4zM4.2 18.4l2.8-2.8 1.4 1.4-2.8 2.8zM15.6 7l2.8-2.8 1.4 1.4L17 8.4z"/></symbol><symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 6h18v4a2 2 0 000 4v4H3v-4a2 2 0 000-4zm11 1v2h2V7zm0 4v2h2v-2zm0 4v2h2v-2z"/></symbol><symbol id="i-bag" viewBox="0 0 24 24"><path d="M9 6a3 3 0 016 0h4l1 16H4L5 6zm2 0h2a1 1 0 00-2 0z"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M12 3l9 8h-3v9h-4v-6h-4v6H6v-9H3z"/></symbol><symbol id="i-swing" viewBox="0 0 24 24"><path d="M3 3h18v2h-2l-1 10h-2l1-10H7l1 10H6L5 5H3zm2 13h6v2H5zm8 0h6v2h-6z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7zm0 4a3 3 0 100 6 3 3 0 000-6z"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 012 2v16a2 2 0 01-2 2H6a2 2 0 01-2-2V4a2 2 0 012-2zm0 3v14h12V5zm2 2h8v2H8zm0 4h8v2H8z"/></symbol></svg>
+<header class="hero">
+  <div class="sun"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">A Christmas Family Escape · Winter MMXXVI</div>
+    <h1>BALI<span class="it">eleven days in the tropics</span></h1>
+    <p class="sub">Canggu · Ubud · Uluwatu · Nusa Penida</p>
+    <div class="routebar">
+      <span><b>IN</b> Sat 19 Dec · HKG ✈ DPS</span><span class="dot">◆</span>
+      <span><b>10 nights</b> · villa in Canggu</span><span class="dot">◆</span>
+      <span><b>OUT</b> Tue 29 Dec · DPS ✈ HKG</span>
+    </div>
+    <div class="countdown" id="countdown"></div>
+  </div>
+  <svg class="waves" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#e6dabf" opacity=".55" d="M0 30 C100 10 200 10 300 30 S500 50 600 30 800 10 900 30 1100 50 1200 30 V70 H0Z"/>
+    <path fill="#efe6d2" d="M0 44 C100 26 200 26 300 44 S500 62 600 44 800 26 900 44 1100 62 1200 44 V70 H0Z"/>
+  </svg>
+</header>
+
+<nav class="strip" aria-label="Days">
+  <div class="strip-in" id="strip"><a class="chip" href="#d19" data-date="2026-12-19"><span>Sat</span><b>19</b></a><a class="chip" href="#d20" data-date="2026-12-20"><span>Sun</span><b>20</b></a><a class="chip" href="#d21" data-date="2026-12-21"><span>Mon</span><b>21</b></a><a class="chip" href="#d22" data-date="2026-12-22"><span>Tue</span><b>22</b></a><a class="chip" href="#d23" data-date="2026-12-23"><span>Wed</span><b>23</b></a><a class="chip" href="#d24" data-date="2026-12-24"><span>Thu</span><b>24</b></a><a class="chip" href="#d25" data-date="2026-12-25"><span>Fri</span><b>25</b></a><a class="chip" href="#d26" data-date="2026-12-26"><span>Sat</span><b>26</b></a><a class="chip" href="#d27" data-date="2026-12-27"><span>Sun</span><b>27</b></a><a class="chip" href="#d28" data-date="2026-12-28"><span>Mon</span><b>28</b></a><a class="chip" href="#d29" data-date="2026-12-29"><span>Tue</span><b>29</b></a></div>
+</nav>
+
+<div class="wrap">
+  <h2 class="sec-title">Good to know</h2>
+  <section class="info">
+    <div class="info-box">
+      <h4><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg>Flights</h4>
+      <p><span class="k">Out · Sat 19 Dec</span><br>CX785 · HKG 10:15 → DPS 15:20</p>
+      <p style="margin-top:8px"><span class="k">Home · Tue 29 Dec</span><br>CX784 · DPS 4:30pm → HKG 9:35pm<br>Check-out 12:00 · van to the airport 1:00pm</p>
+    </div>
+    <div class="info-box">
+      <h4><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg>Where we stay</h4>
+      <p>A villa in Canggu, all ten nights. 7-seater van booked for both airport runs.</p>
+      <p style="margin-top:8px">Floating breakfasts on <b>24</b> and <b>25 Dec</b>.</p>
+    </div>
+    <div class="info-box">
+      <h4><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tent"/></svg>Wolf Pack Winter Camp</h4>
+      <p><span class="k">Mon 21 – Wed 23 Dec</span><br>Jiwa Community Garden, Canggu · 9:00am–2:00pm.<br>Leave the villa 8:30, pick up 2:00. Lunch included; send 2 labelled snacks per kid per day.</p>
+    </div>
+    <div class="info-box">
+      <h4><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-car"/></svg>3-Day private tour</h4>
+      <p><span class="k">Thu 24 · Sat 26 · Mon 28 Dec</span><br>Private transport and driver-guide, entrance tickets, activities and meals listed, 1 bottle of water per person per day. Max 5 pax.</p>
+      <p style="margin-top:8px">Adult IDR 3,200,000 · Child (under 12) IDR 2,850,000 per person.</p>
+    </div>
+    <div class="info-box info-wide">
+      <h4><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg>Still to book or check</h4>
+      <ul class="todo">
+        <li>Mostly, Pererenan — 24 Dec, 2 pax</li>
+        <li>Nanny 6–9pm — 24 Dec</li>
+        <li>Villa manager contact</li>
+        <li>Kecak Dance, Uluwatu — 25 Dec, 5 tickets</li>
+        <li>Jimbaran seafood dinner — 25 Dec</li>
+        <li>Waterbom Family Cabana — 27 Dec</li>
+        <li>Booster seat for the 6yo — ask the driver</li>
+        <li>Rafting insurance covers ages 7–65 — check for the 6yo</li>
+      </ul>
+    </div>
+  </section>
+
+  <h2 class="sec-title">Day by day</h2>
+  <main class="days">
+    <article class="card" id="d19" data-date="2026-12-19">
+      <header class="card-head">
+        <span class="daynum">01</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Sat 19 Dec</span><span class="place">ARRIVAL</span></div>
+          <h3>Touchdown in Bali</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        
+      </header>
+      <div class="body">
+        <p class="blurb">Fly out of Hong Kong mid-morning, land at Ngurah Rai mid-afternoon, and spend the first evening unpacking by the villa pool.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg>CX785 HKG ✈ DPS</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg>Villa check-in</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Home / airport</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">10:15</span><span class="tx">CX785 Hong Kong → Denpasar</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">On the plane</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm">15:20</span><span class="tx">Arrive DPS</span></li><li><span class="tm tm-none"></span><span class="tx">Van to the villa, about 60 min</span></li><li><span class="tm tm-none"></span><span class="tx">Unpack, villa pool</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm tm-none"></span><span class="tx">Made&#x27;s Warung Berawa — Balinese, kid-friendly</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Passports, flight CX785, 7-seater van booked</li></ul></div></div>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=Made%27s+Warung+Berawa%2C+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Made&#x27;s Warung Berawa</a></div>
+      </div>
+    </article>
+    <article class="card" id="d20" data-date="2026-12-20">
+      <header class="card-head">
+        <span class="daynum">02</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Sun 20 Dec</span><span class="place">CANGGU</span></div>
+          <h3>Surf at Batu Bolong</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        
+      </header>
+      <div class="body">
+        <p class="blurb">A first morning in the waves: a lesson for the older two, boogie boarding and sandcastles for the youngest, then pancakes and an early sunset dinner.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wave"/></svg>Surf lesson</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg>Echo Beach sunset</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">8:00–10:00</span><span class="tx">Study time at the villa</span></li><li><span class="tm">9:00</span><span class="tx">Family surf at Batu Bolong — 11 &amp; 8yo with instructor, 6yo boogie board / sand</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">Milk &amp; Madu — pancakes + playground</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa pool rest</span></li><li><span class="tm tm-none"></span><span class="tx">Sunset at Echo Beach</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm">5:30</span><span class="tx">Skool Kitchen — sunset, early seating</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Rash guards, reef-safe sunscreen, water shoes</li></ul></div></div>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=Batu+Bolong+Beach%2C+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Batu Bolong Beach</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Milk+%26+Madu+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Milk &amp; Madu Canggu</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Echo+Beach%2C+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Echo Beach</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Skool+Kitchen+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Skool Kitchen Canggu</a></div>
+      </div>
+    </article>
+    <article class="card card-camp" id="d21" data-date="2026-12-21">
+      <header class="card-head">
+        <span class="daynum">03</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Mon 21 Dec</span><span class="place">CANGGU</span></div>
+          <h3>Wolf Pack Camp · Day 1</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        <div class="flag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tent"/></svg>KIDS CAMP</div>
+      </header>
+      <div class="body">
+        <p class="blurb">First of three camp days at Jiwa Community Gardens. Kids are out 9–2 with lunch included, then an afternoon at the pool and a playground.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tent"/></svg>Camp 9:00–2:00</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-swing"/></svg>Playground</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">7:00–8:30</span><span class="tx">Study time at the villa</span></li><li><span class="tm">8:30</span><span class="tx">Leave for Wolf Pack Camp, Jiwa Community Garden</span></li><li><span class="tm">9:00–2:00</span><span class="tx">Camp</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">At camp — lunch included, kids bring own snacks</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm">2:00</span><span class="tx">Pickup at Jiwa Community Garden</span></li><li><span class="tm">2:30</span><span class="tx">Back at the villa — rest / pool</span></li><li><span class="tm">5:00</span><span class="tx">Mai Main Playground, Canggu</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm tm-none"></span><span class="tx">Dolan Restaurant &amp; Park — swings + slides while you eat</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bag"/></svg><div><b>Pack for camp</b><ul class="pack"><li>Comfortable, lightweight clothes that can get dirty</li><li>Closed-toe shoes for outdoor activities</li><li>A hat or cap for sun protection</li><li>A refillable water bottle</li><li>Sunscreen (put on before arrival)</li><li>Mosquito repellent</li><li>A spare set of clothes in case they get wet or muddy</li><li>A small backpack</li><li>2 snacks per kid per day, labelled</li></ul></div></div>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=Jiwa+Community+Gardens%2C+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Jiwa Community Gardens</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Mai+Main+Playground+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Mai Main Playground Canggu</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Dolan+Restaurant+%26+Park+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Dolan Restaurant &amp; Park Canggu</a></div>
+      </div>
+    </article>
+    <article class="card card-camp" id="d22" data-date="2026-12-22">
+      <header class="card-head">
+        <span class="daynum">04</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Tue 22 Dec</span><span class="place">CANGGU · TANAH LOT</span></div>
+          <h3>Camp + Tanah Lot</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        <div class="flag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tent"/></svg>KIDS CAMP</div>
+      </header>
+      <div class="body">
+        <p class="blurb">Camp day two, then out to the sea temple of Tanah Lot for golden hour.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tent"/></svg>Camp 9:00–2:00</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-temple"/></svg>Sea temple</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">7:00–8:30</span><span class="tx">Study time at the villa</span></li><li><span class="tm">8:30</span><span class="tx">Leave for Wolf Pack Camp, Jiwa Community Garden</span></li><li><span class="tm">9:00–2:00</span><span class="tx">Camp</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">At camp — lunch included, kids bring own snacks</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm">2:00</span><span class="tx">Pickup at Jiwa Community Garden</span></li><li><span class="tm">2:30</span><span class="tx">Back at the villa — rest</span></li><li><span class="tm">4:30</span><span class="tx">Tanah Lot Temple at golden hour</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm tm-none"></span><span class="tx">Bella, Canggu</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Same camp pack as Mon 21 Dec — check shoes / spare clothes are washed</li></ul></div></div>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=Tanah+Lot+Temple" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Tanah Lot Temple</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Bella+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Bella Canggu</a></div>
+      </div>
+    </article>
+    <article class="card card-camp" id="d23" data-date="2026-12-23">
+      <header class="card-head">
+        <span class="daynum">05</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Wed 23 Dec</span><span class="place">CANGGU</span></div>
+          <h3>Camp + Giant Swing</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        <div class="flag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tent"/></svg>KIDS CAMP</div>
+      </header>
+      <div class="body">
+        <p class="blurb">Last camp day. Pool, a giant swing over the rice fields, and one more Echo Beach sunset before an early family dinner.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tent"/></svg>Camp 9:00–2:00</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-swing"/></svg>Giant swing</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">7:00–8:30</span><span class="tx">Study time at the villa</span></li><li><span class="tm">8:30</span><span class="tx">Leave for Wolf Pack Camp, Jiwa Community Garden</span></li><li><span class="tm">9:00–2:00</span><span class="tx">Camp</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">At camp — lunch included, kids bring own snacks</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm">2:00</span><span class="tx">Pickup at Jiwa Community Garden</span></li><li><span class="tm">2:30</span><span class="tx">Back at the villa — pool</span></li><li><span class="tm">5:00</span><span class="tx">G Swing Bali, Canggu</span></li><li><span class="tm tm-none"></span><span class="tx">Sunset at Echo Beach</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm">5:30</span><span class="tx">Santanera Canggu — early family seating</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Same camp pack as Mon 21 Dec — check shoes / spare clothes are washed</li></ul></div></div>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=G+Swing+Bali+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>G Swing Bali Canggu</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Echo+Beach%2C+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Echo Beach</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Santanera+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Santanera Canggu</a></div>
+      </div>
+    </article>
+    <article class="card card-tour" id="d24" data-date="2026-12-24">
+      <header class="card-head">
+        <span class="daynum">06</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Thu 24 Dec</span><span class="place">UBUD</span></div>
+          <h3>Ubud on Christmas Eve</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        <div class="flag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-car"/></svg>PRIVATE TOUR · 1 of 3</div>
+      </header>
+      <div class="body">
+        <p class="blurb">Floating breakfast, then the private driver-guide takes everyone up to Ubud: monkeys, the town centre, a coffee plantation and its giant swing. Back for pizza night and a parents&#x27; date.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-car"/></svg>Private tour</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>Date night</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa — floating breakfast + Christmas crafts</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">8:00–10:00</span><span class="tx">Study time at the villa</span></li><li><span class="tm tm-none"></span><span class="tx">Tour pickup — private driver / guide</span></li><li><span class="tm tm-none"></span><span class="tx">Monkey Forest Ubud</span></li><li><span class="tm tm-none"></span><span class="tx">Ubud Central</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">Tour lunch — included</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm tm-none"></span><span class="tx">Alas Harum Coffee Tour + Giant Swing</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm">6:00–9:00</span><span class="tx">Nanny at the villa — kids&#x27; pizza night</span></li><li><span class="tm tm-none"></span><span class="tx">Parents&#x27; date night: Mostly Restaurant, Pererenan</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Book: Mostly (2 pax), nanny 6–9pm, villa manager contact</li></ul></div></div><details class="ideas"><summary>Other ideas for this day</summary><ul><li>9:00 Tiny Healthy Family Cafe 0+ — 2-level playground</li><li>11:00 Karya Arts &amp; Crafts — hat / bag painting</li><li>Villa pool + Christmas crafts</li><li>Tanah Lot sunset (4pm) — 30 minutes away</li></ul></details>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=Sacred+Monkey+Forest+Sanctuary%2C+Ubud" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Sacred Monkey Forest Sanctuary</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Ubud+Palace" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Ubud Palace</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Alas+Harum+Agro+Tourism%2C+Tegallalang" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Alas Harum Agro Tourism</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Mostly+Restaurant+Pererenan" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Mostly Restaurant Pererenan</a></div>
+      </div>
+    </article>
+    <article class="card card-xmas" id="d25" data-date="2026-12-25">
+      <header class="card-head">
+        <span class="daynum">07</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Fri 25 Dec</span><span class="place">ULUWATU · JIMBARAN</span></div>
+          <h3>Christmas Day</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        <div class="flag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gift"/></svg>MERRY CHRISTMAS</div>
+      </header>
+      <div class="body">
+        <p class="blurb">Presents and a floating breakfast, a quiet late morning at La Brisa&#x27;s kids&#x27; pool, the Kecak fire dance on the Uluwatu cliffs, and seafood on the sand at Jimbaran.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ticket"/></svg>Kecak fire dance</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg>Beach seafood</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa — Christmas presents + floating breakfast</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">8:00–10:00</span><span class="tx">Study time at the villa</span></li><li><span class="tm">11:00</span><span class="tx">La Brisa Beach Club — early, quiet, kids&#x27; pool</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">La Brisa / villa</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm">4:00</span><span class="tx">Uluwatu Temple + Kecak Fire Dance (5 tickets)</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm tm-none"></span><span class="tx">Jimbaran Bay seafood BBQ on the sand — kids pick their fish</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Book: Kecak Dance Uluwatu (5 tickets), Jimbaran dinner</li></ul></div></div>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=La+Brisa+Bali%2C+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>La Brisa Bali</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Uluwatu+Temple" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Uluwatu Temple</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Jimbaran+Bay+Seafood" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Jimbaran Bay Seafood</a></div>
+      </div>
+    </article>
+    <article class="card card-tour" id="d26" data-date="2026-12-26">
+      <header class="card-head">
+        <span class="daynum">08</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Sat 26 Dec</span><span class="place">NUSA PENIDA</span></div>
+          <h3>Island Day: Nusa Penida</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        <div class="flag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-car"/></svg>PRIVATE TOUR · 2 of 3</div>
+      </header>
+      <div class="body">
+        <p class="blurb">Across the strait to Nusa Penida for the day with the driver-guide, lunch included. A quiet order-in dinner back at the villa.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-boat"/></svg>Island day</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-car"/></svg>Private tour</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">8:00–10:00</span><span class="tx">Study time at the villa</span></li><li><span class="tm tm-none"></span><span class="tx">Nusa Penida Tour — private driver / guide</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">Included on the tour</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm tm-none"></span><span class="tx">Back from Nusa Penida</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa — order in</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Car seats: 1 booster for the 6yo — ask the driver</li></ul></div></div><details class="ideas"><summary>Other ideas for this day</summary><ul><li>8:30 Driver day trip to Ubud — Tegalalang Rice Terrace (short walk), Tirta Empul holy spring</li><li>Lunch in Ubud — Locavore / Swept Away</li><li>3:00 Ubud Monkey Forest — 45 min max</li></ul></details>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=Nusa+Penida" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Nusa Penida</a></div>
+      </div>
+    </article>
+    <article class="card" id="d27" data-date="2026-12-27">
+      <header class="card-head">
+        <span class="daynum">09</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Sun 27 Dec</span><span class="place">KUTA</span></div>
+          <h3>Waterbom Day</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        <div class="flag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-drop"/></svg>WATER PARK</div>
+      </header>
+      <div class="body">
+        <p class="blurb">A full day of slides and the lazy river at Waterbom, then Vue in Canggu where kids eat free.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-drop"/></svg>22 slides</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fork"/></svg>Kids eat free</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">8:00–10:00</span><span class="tx">Study time at the villa</span></li><li><span class="tm">9:00–5:00</span><span class="tx">Waterbom Bali, Kuta — 22 slides, lazy river (Family Cabana)</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">In the park</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm tm-none"></span><span class="tx">Waterbom until 5</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm tm-none"></span><span class="tx">Vue Canggu — kids eat free, kids&#x27; corner + pool</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Book: Waterbom Family Cabana</li></ul></div></div><div class="box box-addon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ticket"/></svg><div><b>Add-on option: Bali Safari + Jatiluwih Rice Terrace</b><p>Optional add-on, max 5 pax. Adult IDR 1,300,000 · Child IDR 1,150,000 per person. Includes private transport + driver-guide, entrance tickets, lunch in Bali Safari, 1 bottle of water per person per day.</p></div></div>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=Waterbom+Bali" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Waterbom Bali</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Vue+Beach+Club+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Vue Beach Club Canggu</a></div>
+      </div>
+    </article>
+    <article class="card card-tour" id="d28" data-date="2026-12-28">
+      <header class="card-head">
+        <span class="daynum">10</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Mon 28 Dec</span><span class="place">AYUNG RIVER · UBUD</span></div>
+          <h3>Rafting + Waterfall</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        <div class="flag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-car"/></svg>PRIVATE TOUR · 3 of 3</div>
+      </header>
+      <div class="body">
+        <p class="blurb">White-water on the Ayung River with a snack and lunch, then the falls at Tegenungan, and a garden dinner where the kids can roam.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wave"/></svg>Rafting</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-drop"/></svg>Waterfall</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">8:00–10:00</span><span class="tx">Study time at the villa</span></li><li><span class="tm tm-none"></span><span class="tx">Tour pickup — private driver / guide</span></li><li><span class="tm tm-none"></span><span class="tx">Ayung River Rafting — snack included</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">Tour lunch — included</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm tm-none"></span><span class="tx">Tegenungan Waterfall</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm tm-none"></span><span class="tx">Shelter Canggu — garden, kids can roam</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Safety equipment and rafting insurance included — insurance covers ages 7–65, check for the 6yo</li><li>Free snack on rafting day</li></ul></div></div><details class="ideas"><summary>Other ideas for this day</summary><ul><li>9:00 Family cooking class — 3 hrs, market visit, kids make lunch</li><li>Afternoon: Love Anchor Market souvenirs</li><li>Final sunset: Echo Beach</li></ul></details>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=Ayung+River+Rafting%2C+Ubud" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Ayung River Rafting</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Tegenungan+Waterfall" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Tegenungan Waterfall</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=Shelter+Canggu" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Shelter Canggu</a></div>
+      </div>
+    </article>
+    <article class="card" id="d29" data-date="2026-12-29">
+      <header class="card-head">
+        <span class="daynum">11</span>
+        <div class="head-txt">
+          <div class="meta"><span class="date">Tue 29 Dec</span><span class="place">DEPARTURE</span></div>
+          <h3>Fly Home</h3>
+        </div>
+        <span class="today-badge">Today</span>
+        
+      </header>
+      <div class="body">
+        <p class="blurb">A slow last morning in the pool, one more Milk &amp; Madu, and the van to the airport at 1.</p>
+        <div class="tags"><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg>CX784 DPS ✈ HKG</span><span class="tag"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg>Home</span></div>
+        <div class="plan"><div class="slot"><div class="slot-n">Breakfast</div><ul><li><span class="tm tm-none"></span><span class="tx">Villa — pool morning</span></li></ul></div><div class="slot"><div class="slot-n">Morning</div><ul><li><span class="tm">8:00–10:00</span><span class="tx">Study time at the villa</span></li><li><span class="tm tm-none"></span><span class="tx">Pack / villa pool</span></li><li><span class="tm">12:00</span><span class="tx">Check-out</span></li></ul></div><div class="slot"><div class="slot-n">Lunch</div><ul><li><span class="tm tm-none"></span><span class="tx">Milk &amp; Madu</span></li></ul></div><div class="slot"><div class="slot-n">Afternoon</div><ul><li><span class="tm">1:00</span><span class="tx">Van from the villa to DPS</span></li><li><span class="tm">4:30</span><span class="tx">CX784 Denpasar → Hong Kong</span></li></ul></div><div class="slot"><div class="slot-n">Dinner</div><ul><li><span class="tm">9:35</span><span class="tx">Land in Hong Kong</span></li></ul></div></div>
+        <div class="box"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg><div><b>Pack &amp; book</b><ul class="pack"><li>Check-out 12:00pm · van 1:00pm to DPS</li></ul></div></div>
+        <div class="maps"><span class="maps-l">Maps</span><a class="map" href="https://www.google.com/maps/search/?api=1&query=Ngurah+Rai+International+Airport" target="_blank" rel="noopener"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Ngurah Rai International Airport</a></div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="foot">
+    <div class="stat-row">
+      <div class="stat"><b>11</b><span>Days</span></div>
+      <div class="stat"><b>10</b><span>Nights in Canggu</span></div>
+      <div class="stat"><b>3</b><span>Camp days</span></div>
+      <div class="stat"><b>3</b><span>Private tour days</span></div>
+    </div>
+    <p class="note">Mornings start with study time at the villa, the kids have three camp days in the first week, and the private driver-guide covers Ubud, Nusa Penida and the Ayung River. Christmas Day ends with the fire dance at Uluwatu and seafood on the sand.</p>
+    <p class="credit">From the family trip sheet · updated 17 Dec 2026 · For family planning use</p>
+  </footer>
+</div>
+
+<button class="top" id="toTop" type="button">↑ Top</button>
+
+<script>
+(function(){
+  var START="2026-12-19", END="2026-12-29";
+  var today;
+  try{
+    today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Makassar",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+  }catch(e){var d=new Date();today=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+  var cd=document.getElementById("countdown");
+  function days(a,b){return Math.round((Date.UTC(+b.slice(0,4),+b.slice(5,7)-1,+b.slice(8,10))-Date.UTC(+a.slice(0,4),+a.slice(5,7)-1,+a.slice(8,10)))/86400000);}
+  var todayEl=null;
+  document.querySelectorAll("[data-date]").forEach(function(el){
+    var d=el.getAttribute("data-date");
+    if(d===today){el.classList.add("is-today");if(el.tagName==="ARTICLE")todayEl=el;}
+    else if(d<today){el.classList.add("is-past");}
+  });
+  if(today<START){var n=days(today,START);cd.textContent="Bali in "+n+(n===1?" day":" days");}
+  else if(today<=END){var k=days(START,today)+1;cd.textContent="Day "+k+" of 11 · today's plan below";}
+  else{cd.textContent="Trip complete · terima kasih, Bali";}
+  var chip=document.querySelector(".chip.is-today");
+  if(chip){chip.scrollIntoView({block:"nearest",inline:"center"});}
+  if(todayEl&&!location.hash){setTimeout(function(){todayEl.scrollIntoView({block:"start"});},250);}
+  var btn=document.getElementById("toTop");
+  window.addEventListener("scroll",function(){btn.classList.toggle("show",window.scrollY>900);},{passive:true});
+  btn.addEventListener("click",function(){window.scrollTo({top:0});});
+})();
+</script>
+</body>
+</html>
